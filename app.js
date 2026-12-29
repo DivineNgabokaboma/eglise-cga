@@ -86,8 +86,8 @@ function eventLabel(){
 eventLabel();
 document.addEventListener('visibilitychange',eventLabel);
 setInterval(eventLabel,60000);
-q('#ministries').innerHTML=ministries.map((m,i)=>`<button class="ministry" data-ministry="${i}"><img src="assets/${escapeText(m.img)}" alt="" loading="lazy"><span class="minName">${escapeText(m.name)}<span class="round">${icon('plus')}</span></span></button>`).join('');
-q('#videos').innerHTML=videos.map((v,i)=>`<button class="video" data-video="${i}"><span class="poster"><img src="assets/${escapeText(v.img)}" loading="lazy" alt=""><span class="play">${icon('play')}</span><span class="duration">${escapeText(v.duration)}</span></span><span class="eyebrow">${escapeText(v.type)}</span><span class="vt">${escapeText(v.title)}</span></button>`).join('');
+q('#ministries').innerHTML=ministries.map((m,i)=>`<button class="ministry" data-ministry="${i}"><img src="./${escapeText(m.img)}" alt="" loading="lazy"><span class="minName">${escapeText(m.name)}<span class="round">${icon('plus')}</span></span></button>`).join('');
+q('#videos').innerHTML=videos.map((v,i)=>`<button class="video" data-video="${i}"><span class="poster"><img src="./${escapeText(v.img)}" loading="lazy" alt=""><span class="play">${icon('play')}</span><span class="duration">${escapeText(v.duration)}</span></span><span class="eyebrow">${escapeText(v.type)}</span><span class="vt">${escapeText(v.title)}</span></button>`).join('');
 q('#locations').innerHTML=locationsCGA.map((l,i)=>`<article class="location"><h3>${icon('pin')}${escapeText(l.name)}</h3><p>${escapeText(l.address)}<br>${escapeText(l.landmark)}</p><button class="textLink" aria-label="Préparer ma visite à ${escapeText(l.name)}" data-visit="${i}">Préparer ma visite</button></article>`).join('');
 const panel=q('#panel'),inside=q('#bodyPanel');
 const pad=(kicker,title,html)=>`<div class="dialogPad"><p class="eyebrow">${kicker}</p><h2 id="modalTitle">${escapeText(title)}</h2>${html}</div>`;
@@ -136,14 +136,14 @@ async function copyCity(index){
 }
 function showMin(i){
   const m=ministries[i];
-  openPanel('ministry',`<img class="banner" src="assets/${escapeText(m.img)}" alt="${escapeText(m.alt)}">`+pad(intro.ministeresValides?'Ministères de la CGA':'Présentation proposée à valider',m.name,`<p>${escapeText(m.text)}</p><p>${escapeText(m.invite)}</p><div class="actions"><a class="btn navy" href="${mail('Ministère – '+m.name,'Pourriez-vous me renseigner sur les possibilités de participation dans le domaine « '+m.name+' » ?')}">${icon('mail')}Écrire à la CGA</a></div>`));
+  openPanel('ministry',`<img class="banner" src="./${escapeText(m.img)}" alt="${escapeText(m.alt)}">`+pad(intro.ministeresValides?'Ministères de la CGA':'Présentation proposée à valider',m.name,`<p>${escapeText(m.text)}</p><p>${escapeText(m.invite)}</p><div class="actions"><a class="btn navy" href="${mail('Ministère – '+m.name,'Pourriez-vous me renseigner sur les possibilités de participation dans le domaine « '+m.name+' » ?')}">${icon('mail')}Écrire à la CGA</a></div>`));
 }
 function showPhoto(i){
   photo=(i+gallery.length)%gallery.length;
   const [img,title]=gallery[photo];
   if(mode==='photo'){
-    q('.lightbox img').src='assets/'+img;q('.lightbox img').alt=title;q('#modalTitle').textContent=title;
-  }else openPanel('photo',`<div class="lightbox"><img src="assets/${escapeText(img)}" alt="${escapeText(title)}"><div class="controls"><button aria-label="Photo précédente" class="round" data-step="-1">${icon('prev')}</button><h2 id="modalTitle" aria-live="polite">${escapeText(title)}</h2><button aria-label="Photo suivante" class="round" data-step="1">${icon('next')}</button></div></div>`,true);
+    q('.lightbox img').src='./'+img;q('.lightbox img').alt=title;q('#modalTitle').textContent=title;
+  }else openPanel('photo',`<div class="lightbox"><img src="./${escapeText(img)}" alt="${escapeText(title)}"><div class="controls"><button aria-label="Photo précédente" class="round" data-step="-1">${icon('prev')}</button><h2 id="modalTitle" aria-live="polite">${escapeText(title)}</h2><button aria-label="Photo suivante" class="round" data-step="1">${icon('next')}</button></div></div>`,true);
 }
 panel.addEventListener('keydown',e=>{if(mode==='photo'&&['ArrowLeft','ArrowRight'].includes(e.key))showPhoto(photo+(e.key==='ArrowRight'?1:-1))});
 
@@ -157,7 +157,7 @@ function showVideo(i){
   const link=localFile?'':`<a class="textLink" href="${youtube}" ${external}>Ouvrir sur YouTube</a>`;
   const facebook=v.facebook?.startsWith('https://www.facebook.com/')?
     `<a class="textLink ${localFile?'':'altReplay'}" href="${escapeText(v.facebook)}" ${external}>Revoir sur Facebook</a>`:'';
-  openPanel('video',`<div class="movie"><img src="assets/${escapeText(v.img)}" alt="">${primary}</div>
+  openPanel('video',`<div class="movie"><img src="./${escapeText(v.img)}" alt="">${primary}</div>
     <div class="dialogPad playerText"><h2 id="modalTitle">${escapeText(v.title)}</h2>
     <p class="tiny">Archive de la chaîne Église CGA. ${localFile?'La vidéo s’ouvre sur YouTube avec une connexion Internet.':'Le lecteur YouTube se charge à votre demande.'} Les horaires des anciennes vidéos peuvent avoir changé.</p>
     ${link}${facebook}</div>`,true);
@@ -190,8 +190,8 @@ function changeEvent(i){
   qa('[data-event]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.event)===i)));
   const when=capital(dateFormat(e, {day:'numeric', month:'long',year:'numeric',weekday:'long'}));
   const digits=String(e.telephone || '').replace(/[^0-9]/g,'');
-  const poster=e.affiche ? `<a href="assets/${escapeText(e.affiche)}" ${external}>
-    <img src="assets/${escapeText(e.affiche)}" alt="Affiche de l’événement ${escapeText(e.titre)}">
+  const poster=e.affiche ? `<a href="./${escapeText(e.affiche)}" ${external}>
+    <img src="./${escapeText(e.affiche)}" alt="Affiche de l’événement ${escapeText(e.titre)}">
     <span class="textLink">Voir l’affiche originale</span></a>`:'';
   const cal=!past && e.calendrier ? `<div class="actions"><a class="btn navy" href="${escapeText(e.calendrier)}" download>${icon('calendar')}Ajouter au calendrier</a></div>
     <p class="tiny">Le fichier indique l’heure de début de la rencontre.</p>`:'';
