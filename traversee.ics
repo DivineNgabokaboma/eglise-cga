@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CGA Congo//Agenda//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:cga-traversee-20261231-1676663394501250@cga.invalid
+DTSTAMP:20261229T150000Z
+DTSTART:20261231T200000Z
+SUMMARY:Nuit de Traversée – Cité Grâce Abondante
+LOCATION:1\, rue Zolaboth\, arrêt Karibu\, Kombo\, Brazzaville
+DESCRIPTION:De 21 h à l’aube. Avec le pasteur Orphet Nkouka.\n
+ Entrer dans l’année de l’excellence.
+URL:https://www.facebook.com/photo/?fbid=1676663394501250
+END:VEVENT
+END:VCALENDAR

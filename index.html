@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071939">
+<meta name="description" content="Église Cité Grâce Abondante au Congo. Retrouvez les cultes, les rendez-vous et les adresses de Brazzaville, Pointe-Noire et Dolisie.">
+<title>Cité Grâce Abondante — Église CGA Congo</title>
+<link rel="icon" href="assets/cga.svg">
+<link rel="preload" href="assets/DMSans_700Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/Fraunces_400Regular_Italic.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/pasteur.jpg" as="image">
+<link rel="stylesheet" href="style.css">
+<script defer src="contenu.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.5-8 12-8 12S4 15.5 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+<symbol id="live" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.65" fill="currentColor" stroke="none"/><path d="M7.75 7.6a6.1 6.1 0 0 0 0 8.8m8.5-8.8a6.1 6.1 0 0 1 0 8.8M4.6 4.8a10.3 10.3 0 0 0 0 14.4m14.8-14.4a10.3 10.3 0 0 1 0 14.4"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4.8c0-1.2 1.2-1.9 2.2-1.3l12 7.2c1 .6 1 2 0 2.6l-12 7.2c-1 .6-2.2-.1-2.2-1.3Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+<symbol id="time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-9 3v5m-2.5-2.5h5"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16H3V5a2 2 0 0 1 2-2h10v1"/></symbol>
+<symbol id="map" viewBox="0 0 24 24"><path d="m2 6 7-3 6 3 7-3v15l-7 3-6-3-7 3zM9 3v15M15 6v15"/></symbol>
+<symbol id="yt" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M22.8 7.1c-.25-1.45-1.1-2.35-2.6-2.6A63 63 0 0 0 3.8 4.5C2.3 4.75 1.45 5.65 1.2 7.1a30 30 0 0 0 0 9.8c.25 1.45 1.1 2.35 2.6 2.6a63 63 0 0 0 16.4 0c1.5-.25 2.35-1.15 2.6-2.6a30 30 0 0 0 0-9.8ZM10 8l6.5 4-6.5 4Z"/></symbol>
+<symbol id="fb" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M22.8 12a10.8 10.8 0 1 0-12.5 10.68v-7.55H7.55V12h2.75V9.6c0-2.7 1.6-4.2 4.06-4.2 1.18 0 2.42.21 2.42.21v2.66h-1.37c-1.34 0-1.76.84-1.76 1.7V12h3l-.48 3.13h-2.52v7.55A10.8 10.8 0 0 0 22.8 12Z"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+</svg>
+<header id="head">
+ <div class="wrap bar">
+  <a class="brand" href="#accueil" aria-label="CGA, accueil"><img src="assets/cga.svg" alt="" width="68" height="52">CGA</a>
+  <nav id="nav" aria-label="Navigation principale">
+   <a class="current" href="#accueil">Accueil</a><a href="#eglise">L’Église</a><a href="#ministeres">Ministères</a><a href="#agenda">Agenda</a><a href="#medias">Médias</a><a href="#sites">Nos sites</a>
+  </nav>
+  <button class="live" data-action="live"><svg class="ico"><use href="#live"/></svg>En direct</button>
+  <button class="burger" aria-controls="nav" aria-expanded="false" aria-label="Ouvrir le menu"><svg class="ico"><use href="#menu"/></svg></button>
+ </div>
+</header>
+<main id="contenu">
+ <noscript><p class="nojs">Pour consulter les fiches et les vidéos, activez JavaScript dans votre navigateur. Vous pouvez aussi <a href="mailto:eglisecga@gmail.com">écrire à la CGA</a>.</p></noscript>
+ <section id="accueil" class="hero" aria-label="Bienvenue à la CGA">
+  <div class="backdrops">
+    <img class="scene active" src="assets/pasteur.jpg" fetchpriority="high" alt="Un orateur au micro devant l’assemblée de la CGA">
+    <img class="scene" data-src="assets/louange.jpg" aria-hidden="true" alt="L’assemblée chante et applaudit">
+    <img class="scene" data-src="assets/priere.jpg" aria-hidden="true" alt="Une fidèle en prière, les mains levées">
+  </div>
+  <div class="wrap heroContent">
+   <div class="heroCopy">
+    <p class="kicker">Bienvenue à l’église</p>
+    <h1>Cité Grâce<br><em>Abondante</em></h1>
+    <p class="cities">Brazzaville <i></i> Pointe-Noire <i></i> Dolisie</p>
+    <div class="actions">
+     <button class="btn gold" data-visit="0"><svg class="ico"><use href="#pin"/></svg>Préparer ma visite</button>
+     <button class="btn glass" data-video="0"><svg class="ico"><use href="#play"/></svg>Revoir le culte</button>
+    </div>
+   </div>
+   <div class="heroFoot">
+    <div class="pagination" role="group" aria-label="Photos de l’église"><button data-slide="0" aria-label="Photo du culte" aria-pressed="true"></button><button data-slide="1" aria-label="Photo de louange" aria-pressed="false"></button><button data-slide="2" aria-label="Photo de prière" aria-pressed="false"></button></div>
+    <div class="controls"><button class="round" data-move="-1" aria-label="Photo précédente"><svg class="ico"><use href="#prev"/></svg></button><button class="round" data-move="1" aria-label="Photo suivante"><svg class="ico"><use href="#next"/></svg></button></div>
+   </div>
+  </div>
+ </section>
+ <section class="event" id="agenda" aria-label="Agenda">
+  <div class="wrap ribbon">
+   <div class="date"><b>31</b><span>Déc.<small>2026</small></span></div>
+   <div class="eventTitle"><p class="eyebrow" id="eventStatus">Agenda de l’église</p><h2>Nuit de Traversée</h2></div>
+   <div class="eventMeta"><span><svg class="ico"><use href="#time"/></svg>21 h 00 à l’aube</span><span><svg class="ico"><use href="#pin"/></svg>Brazzaville, arrêt Karibu</span></div>
+   <button class="btn navy" data-action="agenda">Voir l’événement</button>
+  </div>
+ </section>
+ <section id="eglise" class="wrap section intro">
+  <div class="portrait">
+   <button class="photo" data-photo="0" aria-label="Agrandir la photo de groupe"><img src="assets/groupe.png" alt="Photo de groupe dans l’église Cité Grâce Abondante" width="960" height="640" loading="lazy"><span class="round"><svg class="ico"><use href="#expand"/></svg></span></button>
+   <button class="textLink" data-photo="0">Parcourir les photos de l’église</button>
+  </div>
+  <div>
+   <p class="kicker">Notre église</p><h2>Une même foi,<br><em>trois villes.</em></h2>
+   <p>À Brazzaville, à Pointe-Noire et à Dolisie, la Cité Grâce Abondante vous accueille pour prier, chanter et écouter la Parole de Dieu.</p>
+   <p>Vous nous découvrez pour la première fois ? Regardez un culte ou choisissez l’assemblée la plus proche pour préparer votre visite.</p>
+   <div class="folds">
+    <details><summary>Notre vision <svg class="ico"><use href="#plus"/></svg></summary><p><strong>Exemple à valider</strong></p><p id="vision"></p></details>
+    <details><summary>Notre mission <svg class="ico"><use href="#plus"/></svg></summary><p><strong>Exemple à valider</strong></p><p id="mission"></p></details>
+   </div>
+  </div>
+ </section>
+ <section id="ministeres" class="soft">
+  <div class="wrap section">
+   <div class="sectHead"><div><p class="kicker">Vie de l’église</p><h2>Nos <em>ministères</em></h2></div><p id="infoMinisteres">Exemples d’engagement à confirmer avec l’équipe de la CGA.</p></div>
+   <div class="grid ministries" id="ministries"></div>
+  </div>
+ </section>
+ <section id="medias" class="wrap section">
+  <div class="sectHead"><div><p class="kicker">Cultes et enseignements</p><h2>La CGA <em>en vidéo</em></h2></div>
+   <a href="https://www.youtube.com/@eglisecga8179" target="_blank" rel="noopener noreferrer" class="btn line"><svg class="ico"><use href="#yt"/></svg>Chaîne YouTube</a></div>
+  <div class="grid videos" id="videos"></div>
+ </section>
+ <section id="sites" class="sites">
+  <div class="wrap section">
+   <div class="sectHead"><div><p class="kicker">Nous rejoindre</p><h2>Nos lieux <em>de culte</em></h2></div><p>Avant de vous déplacer, contactez l’église pour connaître les horaires de votre assemblée.</p></div>
+   <div class="grid locations" id="locations"></div>
+  </div>
+ </section>
+</main>
+<footer>
+ <div class="wrap footerTop">
+  <a class="brand" href="#accueil" aria-label="Cité Grâce Abondante, retour à l’accueil"><img src="assets/cga.svg" alt="" width="68" height="52">CGA</a>
+  <a href="mailto:eglisecga@gmail.com"><svg class="ico"><use href="#mail"/></svg>eglisecga@gmail.com</a>
+  <div class="social">
+  <a href="https://www.facebook.com/eglisecga/" aria-label="Facebook de l’église" target="_blank" rel="noopener noreferrer"><svg class="ico"><use href="#fb"/></svg>Facebook</a>
+  <a href="https://www.youtube.com/@eglisecga8179" aria-label="YouTube de l’église" target="_blank" rel="noopener noreferrer"><svg class="ico"><use href="#yt"/></svg>YouTube</a></div>
+ </div>
+ <div class="wrap footerEnd"><span>© Cité Grâce Abondante, République du Congo</span><button data-action="credits">Crédits et confidentialité</button></div>
+</footer>
+<dialog id="panel" aria-labelledby="modalTitle">
+ <button class="round shut" aria-label="Fermer"><svg class="ico"><use href="#close"/></svg></button>
+ <div id="bodyPanel"></div>
+</dialog>
+</body>
+</html>
